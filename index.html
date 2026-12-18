@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#001026">
+<title>Daily Record — Kanlian Ferry</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com">
+<style>
+  html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#f4f6fa}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+  #ld{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font:600 15px system-ui,sans-serif;color:#555;transition:opacity .3s}
+  #ld img{width:64px;height:64px}
+  #ld.hide{opacity:0;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="ld"><img src="icon.svg" alt=""><span>Memuat…</span></div>
+<iframe id="app" title="Daily Record — Kanlian Ferry"
+  src="https://script.google.com/macros/s/AKfycbzwFIEnf8Ot6WkZefXy8ri-OoJ7o9HCIHtZUGB3MQrvGCFYOtATd9Bu1wL4udcfCVpVKQ/exec"
+  allow="clipboard-write; fullscreen; camera"
+  onload="document.getElementById('ld').classList.add('hide')"></iframe>
+</body>
+</html>
